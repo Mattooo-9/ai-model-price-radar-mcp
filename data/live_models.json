@@ -1,6 +1,6 @@
 {
-  "updated_at": 1798072749,
-  "updated_utc": "2026-12-24 00:39 UTC",
+  "updated_at": 1798120596,
+  "updated_utc": "2026-12-24 13:56 UTC",
   "count": 480,
   "free_count": 18,
   "errors": [],
@@ -186,6 +186,16 @@
       "is_open_weight": false
     },
     {
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "name": "Meta: Llama 3.1 8B Instruct",
+      "context_length": 131072,
+      "input_per_1m_usd": 0.02,
+      "output_per_1m_usd": 0.04,
+      "blended_per_1m_usd": 0.025,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
       "id": "mistralai/mistral-nemo",
       "name": "Mistral: Mistral Nemo",
       "context_length": 131072,
@@ -239,9 +249,9 @@
       "id": "deepseek/deepseek-v4.1-flash-1214",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "context_length": 1048576,
-      "input_per_1m_usd": 0.012,
-      "output_per_1m_usd": 0.12,
-      "blended_per_1m_usd": 0.039,
+      "input_per_1m_usd": 0.02,
+      "output_per_1m_usd": 0.1,
+      "blended_per_1m_usd": 0.04,
       "is_free": false,
       "is_open_weight": true
     },
@@ -249,9 +259,9 @@
       "id": "~deepseek/deepseek-flash-latest",
       "name": "DeepSeek: DeepSeek Flash Latest",
       "context_length": 1048576,
-      "input_per_1m_usd": 0.012,
-      "output_per_1m_usd": 0.12,
-      "blended_per_1m_usd": 0.039,
+      "input_per_1m_usd": 0.02,
+      "output_per_1m_usd": 0.1,
+      "blended_per_1m_usd": 0.04,
       "is_free": false,
       "is_open_weight": true
     },
@@ -294,6 +304,16 @@
       "blended_per_1m_usd": 0.046,
       "is_free": false,
       "is_open_weight": false
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.028,
+      "output_per_1m_usd": 0.108,
+      "blended_per_1m_usd": 0.048,
+      "is_free": false,
+      "is_open_weight": true
     },
     {
       "id": "qwen/qwen4-35b-a3b",
@@ -356,32 +376,12 @@
       "is_open_weight": false
     },
     {
-      "id": "meta-llama/llama-3.1-8b-instruct",
-      "name": "Meta: Llama 3.1 8B Instruct",
-      "context_length": 131072,
-      "input_per_1m_usd": 0.05,
-      "output_per_1m_usd": 0.08,
-      "blended_per_1m_usd": 0.0575,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "name": "Mistral: Mistral Small 3",
       "context_length": 32768,
       "input_per_1m_usd": 0.05,
       "output_per_1m_usd": 0.08,
       "blended_per_1m_usd": 0.0575,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.035,
-      "output_per_1m_usd": 0.133,
-      "blended_per_1m_usd": 0.0595,
       "is_free": false,
       "is_open_weight": true
     },
@@ -402,6 +402,26 @@
       "input_per_1m_usd": 0.035,
       "output_per_1m_usd": 0.14,
       "blended_per_1m_usd": 0.0613,
+      "is_free": false,
+      "is_open_weight": false
+    },
+    {
+      "id": "tencent/hy4-flash",
+      "name": "Tencent: Hy4 flash",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.035,
+      "output_per_1m_usd": 0.1405,
+      "blended_per_1m_usd": 0.0614,
+      "is_free": false,
+      "is_open_weight": false
+    },
+    {
+      "id": "tencent/hy4.1-flash",
+      "name": "Tencent: Hy4.1 flash",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.035,
+      "output_per_1m_usd": 0.1405,
+      "blended_per_1m_usd": 0.0614,
       "is_free": false,
       "is_open_weight": false
     },
@@ -596,16 +616,6 @@
       "is_open_weight": false
     },
     {
-      "id": "google/gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B ",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.0638,
-      "output_per_1m_usd": 0.1913,
-      "blended_per_1m_usd": 0.0957,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
       "id": "subquadratic/subq-savant-1.5",
       "name": "Subquadratic: SubQ Savant 1.5",
       "context_length": 4194304,
@@ -736,6 +746,16 @@
       "is_open_weight": false
     },
     {
+      "id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B ",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.075,
+      "output_per_1m_usd": 0.225,
+      "blended_per_1m_usd": 0.1125,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
       "id": "qwen/qwen3.5-flash-02-23",
       "name": "Qwen: Qwen3.5-Flash",
       "context_length": 1000000,
@@ -774,16 +794,6 @@
       "blended_per_1m_usd": 0.12,
       "is_free": false,
       "is_open_weight": true
-    },
-    {
-      "id": "tencent/hy4-flash",
-      "name": "Tencent: Hy4 flash",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.07,
-      "output_per_1m_usd": 0.281,
-      "blended_per_1m_usd": 0.1228,
-      "is_free": false,
-      "is_open_weight": false
     },
     {
       "id": "mistralai/mistral-5-flash",
@@ -844,16 +854,6 @@
       "blended_per_1m_usd": 0.13,
       "is_free": false,
       "is_open_weight": true
-    },
-    {
-      "id": "minimax/minimax-m3.1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.075,
-      "output_per_1m_usd": 0.3,
-      "blended_per_1m_usd": 0.1312,
-      "is_free": false,
-      "is_open_weight": false
     },
     {
       "id": "mistralai/mistral-small-2603:batch",
@@ -1334,6 +1334,16 @@
       "blended_per_1m_usd": 0.25,
       "is_free": false,
       "is_open_weight": true
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "blended_per_1m_usd": 0.2625,
+      "is_free": false,
+      "is_open_weight": false
     },
     {
       "id": "upstage/solar-pro4",
@@ -1946,6 +1956,16 @@
       "is_open_weight": false
     },
     {
+      "id": "nvidia/nemotron-3-ultra-550b-a55b",
+      "name": "NVIDIA: Nemotron 3 Ultra",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.3,
+      "output_per_1m_usd": 1.2,
+      "blended_per_1m_usd": 0.525,
+      "is_free": false,
+      "is_open_weight": false
+    },
+    {
       "id": "meta/muse-glimmer-30b",
       "name": "Meta: Muse Glimmer 30B",
       "context_length": 131072,
@@ -2146,16 +2166,6 @@
       "is_open_weight": true
     },
     {
-      "id": "thinkingmachines/inkling-small",
-      "name": "Thinking Machines: Inkling Small",
-      "context_length": 524288,
-      "input_per_1m_usd": 0.45,
-      "output_per_1m_usd": 1.2,
-      "blended_per_1m_usd": 0.6375,
-      "is_free": false,
-      "is_open_weight": false
-    },
-    {
       "id": "qwen/qwen3.5-27b:tee",
       "name": "Qwen: Qwen3.5-27B (TEE)",
       "context_length": 262144,
@@ -2218,16 +2228,6 @@
     {
       "id": "bytedance-seed/seed-2.0-lite",
       "name": "ByteDance Seed: Seed-2.0-Lite",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.25,
-      "output_per_1m_usd": 2.0,
-      "blended_per_1m_usd": 0.6875,
-      "is_free": false,
-      "is_open_weight": false
-    },
-    {
-      "id": "nvidia/nemotron-3-ultra-550b-a55b",
-      "name": "NVIDIA: Nemotron 3 Ultra",
       "context_length": 262144,
       "input_per_1m_usd": 0.25,
       "output_per_1m_usd": 2.0,
