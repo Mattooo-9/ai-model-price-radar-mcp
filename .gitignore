@@ -1,0 +1,5 @@
+.env
+data/*
+!data/live_models.json
+__pycache__/
+*.pyc
