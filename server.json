@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Mattooo-9/ai-model-price-radar-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency Python MCP server tracking live OpenRouter LLM API pricing, free models, and self-host GPU break-even costs.",
+  "repository": {
+    "url": "https://github.com/Mattooo-9/ai-model-price-radar-mcp",
+    "source": "github"
+  }
+}
