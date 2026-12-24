@@ -1,0 +1,33 @@
+name: update-live-models
+
+on:
+  schedule:
+    - cron: "15 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Refresh live OpenRouter models and README table
+        env:
+          RUNPOD_REF_CODE: ${{ vars.RUNPOD_REF_CODE || 'qyhj6rft' }}
+        run: python update_readme.py
+      - name: Commit updated prices if changed
+        run: |
+          if git diff --quiet && [ -z "$(git ls-files --others --exclude-standard data/)" ]; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/live_models.json
+          git commit -m "chore: update live AI model prices [skip ci]"
+          git push
