@@ -1,0 +1,68 @@
+# AI Model Price Radar MCP (`ai-model-price-radar`)
+
+[![tests](https://github.com/Mattooo-9/ai-model-price-radar-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Mattooo-9/ai-model-price-radar-mcp/actions/workflows/ci.yml)
+
+Live LLM API pricing & free-tier tracker (`OpenRouter` public API, zero keys required) exposed as:
+1. A **zero-dependency Python 3 MCP stdio server** (`get_free_models`, `get_cheapest_models`, `compare_selfhost_vs_api`)
+2. A **self-updating public JSON feed** refreshed every 6 hours via GitHub Actions (`raw.githubusercontent.com`)
+3. A **live break-even guide** comparing API spend vs self-hosting open-weight models on dedicated GPUs
+
+## Live AI Model Prices
+
+<!-- LIVE_MODELS_START -->
+_Last auto-updated: **2026-12-24 00:38 UTC** (480 live models, **18 free** via OpenRouter API). Raw JSON feed: [`data/live_models.json`](https://raw.githubusercontent.com/Mattooo-9/ai-model-price-radar-mcp/main/data/live_models.json)_
+
+### Free Models (`$0 / 1M` tokens, top by context)
+
+| Model ID | Context | Input $/1M | Output $/1M | Open-Weight |
+|---|---:|---:|---:|:---:|
+| `google/lyria-3-clip-preview` | 1,048,576 | $0.0000 | $0.0000 | No |
+| `google/lyria-3-pro-preview` | 1,048,576 | $0.0000 | $0.0000 | No |
+| `google/lyria-4` | 1,048,576 | $0.0000 | $0.0000 | No |
+| `particle-ai/particle-1:free` | 1,048,576 | $0.0000 | $0.0000 | No |
+| `prime-intellect/intellect-4:free` | 1,048,576 | $0.0000 | $0.0000 | No |
+| `z-ai/glm-5.3:free` | 1,048,576 | $0.0000 | $0.0000 | Yes |
+| `~z-ai/glm-latest:free` | 1,048,576 | $0.0000 | $0.0000 | Yes |
+| `nvidia/nemotron-3-ultra-550b-a55b:free` | 1,000,000 | $0.0000 | $0.0000 | No |
+| `nvidia/nemotron-3.5-lightning:free` | 1,000,000 | $0.0000 | $0.0000 | No |
+| `nvidia/nemotron-3.5-super-vl:free` | 1,000,000 | $0.0000 | $0.0000 | No |
+
+### Cheapest Paid Models (`>= 32k` context)
+
+| Model ID | Context | Input $/1M | Output $/1M | Open-Weight |
+|---|---:|---:|---:|:---:|
+| `mistralai/mistral-nemo` | 131,072 | $0.0290 | $0.0300 | Yes |
+| `scaledown/extract` | 1,000,000 | $0.0400 | $0.0000 | No |
+| `scaledown/summarize` | 1,000,000 | $0.0400 | $0.0000 | No |
+| `scaledown/toolcall-fast` | 100,000 | $0.0400 | $0.0000 | No |
+| `z-ai/glm-5.3-flash:batch` | 1,048,576 | $0.0230 | $0.0680 | Yes |
+| `deepseek/deepseek-v4.1-flash-1214` | 1,048,576 | $0.0120 | $0.1200 | Yes |
+| `~deepseek/deepseek-flash-latest` | 1,048,576 | $0.0120 | $0.1200 | Yes |
+| `thinkingmachines/inkling-2-mini` | 1,048,576 | $0.0248 | $0.0990 | No |
+| `nvidia/nemotron-3.5-lightning` | 262,144 | $0.0250 | $0.1000 | No |
+| `openai/gpt-oss-20b:batch` | 131,072 | $0.0240 | $0.1120 | No |
+| `qwen/qwen4-35b-a3b` | 1,048,576 | $0.0200 | $0.1500 | Yes |
+| `upstage/solar-mini-4-5` | 524,288 | $0.0300 | $0.1200 | No |
+
+> **High token volume?** Self-host open-weight models (`Qwen`, `Llama`, `DeepSeek`, `Mistral`) on a dedicated GPU starting near `$0.16–$0.34/hr`: [Deploy on Runpod](https://runpod.io?ref=qyhj6rft) *(referral link)* · [Compare live GPU prices](https://github.com/Mattooo-9/gpu-price-radar-mcp).
+<!-- LIVE_MODELS_END -->
+
+## Quick Setup (Claude Desktop / Cursor / Antigravity)
+```json
+{
+  "mcpServers": {
+    "ai-model-price-radar": {
+      "command": "python",
+      "args": ["/path/to/ai-model-price-radar-mcp/mcp_server.py"]
+    }
+  }
+}
+```
+
+## Local Test
+```bash
+python model_radar.py --live --free --limit 10
+python -m unittest discover -s tests -v
+```
+
+> **Affiliate disclosure:** Self-hosting deployment links to Runpod include the maintainer's referral parameter (`ref=qyhj6rft`) at zero extra cost to users. Override or disable via `RUNPOD_REF_CODE`.
