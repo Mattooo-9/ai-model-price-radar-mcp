@@ -1,6 +1,6 @@
 {
-  "updated_at": 1798178732,
-  "updated_utc": "2026-12-25 06:05 UTC",
+  "updated_at": 1798206697,
+  "updated_utc": "2026-12-25 13:51 UTC",
   "count": 480,
   "free_count": 18,
   "errors": [],
@@ -2246,16 +2246,6 @@
       "is_open_weight": true
     },
     {
-      "id": "amazon/ergo-1.0:batch",
-      "name": "Amazon Ergo (batch)",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.5,
-      "output_per_1m_usd": 1.366,
-      "blended_per_1m_usd": 0.7165,
-      "is_free": false,
-      "is_open_weight": false
-    },
-    {
       "id": "meta-llama/llama-3.1-70b-instruct",
       "name": "Meta: Llama 3.1 70B Instruct",
       "context_length": 131072,
@@ -2264,6 +2254,16 @@
       "blended_per_1m_usd": 0.72,
       "is_free": false,
       "is_open_weight": true
+    },
+    {
+      "id": "amazon/ergo-1.0:batch",
+      "name": "Amazon Ergo (batch)",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.485,
+      "output_per_1m_usd": 1.466,
+      "blended_per_1m_usd": 0.7303,
+      "is_free": false,
+      "is_open_weight": false
     },
     {
       "id": "qwen/qwen3.6-plus",
