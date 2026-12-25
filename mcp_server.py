@@ -80,7 +80,10 @@ def handle_tool_call(name: str, arguments: dict[str, Any] | None) -> dict[str, A
         q = str(args.get("model_query", "")).strip()
         m_tokens = max(0.1, float(args.get("monthly_million_tokens") or 50))
         gpu_hr = max(0.05, float(args.get("gpu_hourly_usd") or 0.34))
-        paid = [m for m in filter_models(snap["models"], query=q, limit=25) if not m["is_free"]]
+        paid = [
+            m for m in filter_models(snap["models"], query=q, open_weight_only=True, limit=25)
+            if not m["is_free"] and not m["id"].endswith((":batch", ":tee"))
+        ] or [m for m in filter_models(snap["models"], query=q, limit=25) if not m["is_free"]]
         if not paid:
             return {"content": [{"type": "text", "text": f"No paid model matched '{q}'."}], "isError": True}
         m = paid[0]

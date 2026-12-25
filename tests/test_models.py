@@ -30,6 +30,24 @@ class TestAIModelRadar(unittest.TestCase):
                     "pricing": {"prompt": "0.0000002", "completion": "0.0000006"},
                 },
                 {
+                    "id": "meta/muse-glimmer-1.5",
+                    "name": "Meta Muse Glimmer 1.5",
+                    "context_length": 131072,
+                    "pricing": {"prompt": "0.0000003", "completion": "0.000001"},
+                },
+                {
+                    "id": "qwen/qwen4-35b-a3b:batch",
+                    "name": "Qwen4 35B A3B (batch)",
+                    "context_length": 262144,
+                    "pricing": {"prompt": "0.00000003", "completion": "0.0000001"},
+                },
+                {
+                    "id": "qwen/qwen4-35b-a3b",
+                    "name": "Qwen4 35B A3B",
+                    "context_length": 262144,
+                    "pricing": {"prompt": "0.00000006", "completion": "0.00000028"},
+                },
+                {
                     "id": "vendor/closed-max",
                     "name": "Closed Max",
                     "context_length": 200000,
@@ -38,12 +56,15 @@ class TestAIModelRadar(unittest.TestCase):
             ]
         }
         rows = parse_openrouter_models(fixture)
-        self.assertEqual(len(rows), 3)
+        self.assertEqual(len(rows), 6)
         self.assertTrue(rows[0]["is_free"])
-        self.assertEqual(rows[1]["input_per_1m_usd"], 0.2)
-        self.assertEqual(rows[1]["output_per_1m_usd"], 0.6)
+        by_id = {r["id"]: r for r in rows}
+        self.assertEqual(by_id["deepseek/deepseek-chat"]["input_per_1m_usd"], 0.2)
+        self.assertEqual(by_id["deepseek/deepseek-chat"]["output_per_1m_usd"], 0.6)
+        self.assertTrue(by_id["meta/muse-glimmer-1.5"]["is_open_weight"])
+        self.assertFalse(by_id["vendor/closed-max"]["is_open_weight"])
         self.assertEqual(len(filter_models(rows, free_only=True)), 1)
-        self.assertEqual(len(filter_models(rows, open_weight_only=True)), 2)
+        self.assertEqual(len(filter_models(rows, open_weight_only=True)), 5)
 
     def test_mcp_rpc_endpoints(self) -> None:
         init = handle_rpc({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {}})
@@ -53,6 +74,17 @@ class TestAIModelRadar(unittest.TestCase):
         self.assertIn("get_free_models", names)
         self.assertIn("get_cheapest_models", names)
         self.assertIn("compare_selfhost_vs_api", names)
+        cmp_res = handle_rpc(
+            {
+                "jsonrpc": "2.0",
+                "id": 3,
+                "method": "tools/call",
+                "params": {"name": "compare_selfhost_vs_api", "arguments": {"model_query": "qwen4-35b-a3b"}},
+            }
+        )
+        self.assertFalse(cmp_res["result"]["isError"])
+        self.assertNotIn(":batch", cmp_res["result"]["content"][0]["text"])
+        self.assertNotIn(":tee", cmp_res["result"]["content"][0]["text"])
 
 
 if __name__ == "__main__":

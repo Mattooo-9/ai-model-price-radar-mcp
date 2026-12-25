@@ -59,7 +59,11 @@ def parse_openrouter_models(payload: dict[str, Any]) -> list[dict[str, Any]]:
                 "is_free": in_per_m == 0.0 and out_per_m == 0.0,
                 "is_open_weight": any(
                     tag in mid.lower()
-                    for tag in ("llama", "qwen", "deepseek", "mistral", "gemma", "phi", "glm", "yi-", "command-r")
+                    for tag in (
+                        "llama", "qwen", "deepseek", "mistral", "gemma", "phi", "glm",
+                        "yi-", "command-r", "muse-glimmer", "muse-spark-open", "ergo",
+                        "minimax", "kimi", "nemotron", "olmo",
+                    )
                 ),
             }
         )
