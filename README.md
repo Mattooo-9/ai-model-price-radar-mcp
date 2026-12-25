@@ -10,7 +10,7 @@ Live LLM API pricing & free-tier tracker (`OpenRouter` public API, zero keys req
 ## Live AI Model Prices
 
 <!-- LIVE_MODELS_START -->
-_Last auto-updated: **2026-12-25 22:06 UTC** (481 live models, **18 free** via OpenRouter API). Raw JSON feed: [`data/live_models.json`](https://raw.githubusercontent.com/Mattooo-9/ai-model-price-radar-mcp/main/data/live_models.json)_
+_Last auto-updated: **2026-12-25 22:58 UTC** (481 live models, **18 free** via OpenRouter API). Raw JSON feed: [`data/live_models.json`](https://raw.githubusercontent.com/Mattooo-9/ai-model-price-radar-mcp/main/data/live_models.json)_
 
 ### Free Models (`$0 / 1M` tokens, top by context)
 
