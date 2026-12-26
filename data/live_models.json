@@ -1,6 +1,6 @@
 {
-  "updated_at": 1798264609,
-  "updated_utc": "2026-12-26 05:56 UTC",
+  "updated_at": 1798290599,
+  "updated_utc": "2026-12-26 13:09 UTC",
   "count": 482,
   "free_count": 18,
   "errors": [],
@@ -646,6 +646,16 @@
       "is_open_weight": true
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "name": "DeepSeek: DeepSeek V4.1 Flash",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.05,
+      "output_per_1m_usd": 0.24,
+      "blended_per_1m_usd": 0.0975,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
       "id": "subquadratic/subq-savant-1.5",
       "name": "Subquadratic: SubQ Savant 1.5",
       "context_length": 4194304,
@@ -916,6 +926,16 @@
       "is_open_weight": false
     },
     {
+      "id": "qwen/qwen3-30b-a3b-instruct-2507",
+      "name": "Qwen: Qwen3 30B A3B Instruct 2507",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.09,
+      "output_per_1m_usd": 0.3,
+      "blended_per_1m_usd": 0.1425,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
       "id": "z-ai/glm-4.7-flash",
       "name": "Z.ai: GLM 4.7 Flash",
       "context_length": 131072,
@@ -951,16 +971,6 @@
       "context_length": 262144,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.15,
-      "blended_per_1m_usd": 0.15,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
-      "id": "qwen/qwen3-30b-a3b-instruct-2507",
-      "name": "Qwen: Qwen3 30B A3B Instruct 2507",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.1,
-      "output_per_1m_usd": 0.3,
       "blended_per_1m_usd": 0.15,
       "is_free": false,
       "is_open_weight": true
@@ -1324,16 +1334,6 @@
       "blended_per_1m_usd": 0.2375,
       "is_free": false,
       "is_open_weight": false
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "name": "DeepSeek: DeepSeek V4.1 Flash",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.13,
-      "output_per_1m_usd": 0.59,
-      "blended_per_1m_usd": 0.245,
-      "is_free": false,
-      "is_open_weight": true
     },
     {
       "id": "minimax/minimax-m3.1-flash",
