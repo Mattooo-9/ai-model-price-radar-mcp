@@ -2,15 +2,15 @@
 
 [![tests](https://github.com/Mattooo-9/ai-model-price-radar-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Mattooo-9/ai-model-price-radar-mcp/actions/workflows/ci.yml)
 
-Live LLM API pricing & free-tier tracker (`OpenRouter` public API, zero keys required) exposed as:
-1. A **zero-dependency Python 3 MCP stdio server** (`get_free_models`, `get_cheapest_models`, `compare_selfhost_vs_api`)
-2. A **self-updating public JSON feed** refreshed every 6 hours via GitHub Actions (`raw.githubusercontent.com`)
-3. A **live break-even guide** comparing API spend vs self-hosting open-weight models on dedicated GPUs
+Live LLM API pricing & free-tier tracker (`OpenRouter` public API, zero keys required) exposed automatically:
+1. **Zero-click live break-even calculator:** [mattooo-9.github.io/gpu-price-radar-mcp](https://mattooo-9.github.io/gpu-price-radar-mcp/)
+2. **Official MCP Registry server** (`io.github.Mattooo-9/ai-model-price-radar-mcp`) — zero-clone Docker image (`get_free_models`, `get_cheapest_models`, `compare_selfhost_vs_api`)
+3. **Self-updating public JSON feed** refreshed every 6 hours via GitHub Actions (`raw.githubusercontent.com`)
 
 ## Live AI Model Prices
 
 <!-- LIVE_MODELS_START -->
-_Last auto-updated: **2026-12-25 22:58 UTC** (481 live models, **18 free** via OpenRouter API). Raw JSON feed: [`data/live_models.json`](https://raw.githubusercontent.com/Mattooo-9/ai-model-price-radar-mcp/main/data/live_models.json)_
+_Last auto-updated: **2026-12-25 22:06 UTC** (481 live models, **18 free** via OpenRouter API). Raw JSON feed: [`data/live_models.json`](https://raw.githubusercontent.com/Mattooo-9/ai-model-price-radar-mcp/main/data/live_models.json)_
 
 ### Free Models (`$0 / 1M` tokens, top by context)
 
@@ -47,7 +47,19 @@ _Last auto-updated: **2026-12-25 22:58 UTC** (481 live models, **18 free** via O
 > **High token volume?** Self-host open-weight models (`Qwen`, `Llama`, `DeepSeek`, `Mistral`) on a dedicated GPU starting near `$0.16–$0.34/hr`: [Deploy on Runpod](https://runpod.io?ref=qyhj6rft) *(referral link)* · [Compare live GPU prices](https://github.com/Mattooo-9/gpu-price-radar-mcp).
 <!-- LIVE_MODELS_END -->
 
-## Quick Setup (Claude Desktop / Cursor / Antigravity)
+## Zero-Clone Setup (Recommended — Official MCP Registry / GHCR)
+```json
+{
+  "mcpServers": {
+    "ai-model-price-radar": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "ghcr.io/mattooo-9/ai-model-price-radar-mcp:1.0.1"]
+    }
+  }
+}
+```
+
+Or run from local Python without Docker:
 ```json
 {
   "mcpServers": {
