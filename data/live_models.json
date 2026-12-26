@@ -1,7 +1,7 @@
 {
-  "updated_at": 1798239501,
-  "updated_utc": "2026-12-25 22:58 UTC",
-  "count": 481,
+  "updated_at": 1798264609,
+  "updated_utc": "2026-12-26 05:56 UTC",
+  "count": 482,
   "free_count": 18,
   "errors": [],
   "models": [
@@ -366,6 +366,16 @@
       "is_open_weight": false
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.026,
+      "output_per_1m_usd": 0.151,
+      "blended_per_1m_usd": 0.0572,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "name": "Mistral: Mistral Small 3",
       "context_length": 32768,
@@ -466,16 +476,6 @@
       "is_open_weight": true
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.03,
-      "output_per_1m_usd": 0.176,
-      "blended_per_1m_usd": 0.0665,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
       "id": "qwen/qwen4-35b-a3b:batch",
       "name": "Qwen: Qwen4 35B A3B (batch)",
       "context_length": 1048576,
@@ -534,6 +534,16 @@
       "blended_per_1m_usd": 0.0772,
       "is_free": false,
       "is_open_weight": false
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.069,
+      "output_per_1m_usd": 0.116,
+      "blended_per_1m_usd": 0.0808,
+      "is_free": false,
+      "is_open_weight": true
     },
     {
       "id": "ibm-granite/granite-4.2-8b",
@@ -626,12 +636,12 @@
       "is_open_weight": false
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash",
-      "name": "DeepSeek: DeepSeek V4.1 Flash",
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "context_length": 1048576,
-      "input_per_1m_usd": 0.05,
-      "output_per_1m_usd": 0.24,
-      "blended_per_1m_usd": 0.0975,
+      "input_per_1m_usd": 0.045,
+      "output_per_1m_usd": 0.25,
+      "blended_per_1m_usd": 0.0963,
       "is_free": false,
       "is_open_weight": true
     },
@@ -704,26 +714,6 @@
       "blended_per_1m_usd": 0.1,
       "is_free": false,
       "is_open_weight": false
-    },
-    {
-      "id": "google/gemma-4-31b-it",
-      "name": "Google: Gemma 4 31B",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.089,
-      "output_per_1m_usd": 0.148,
-      "blended_per_1m_usd": 0.1038,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1017",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.04,
-      "output_per_1m_usd": 0.3,
-      "blended_per_1m_usd": 0.105,
-      "is_free": false,
-      "is_open_weight": true
     },
     {
       "id": "amazon/nova-lite-v1",
@@ -882,16 +872,6 @@
       "input_per_1m_usd": 0.08,
       "output_per_1m_usd": 0.28,
       "blended_per_1m_usd": 0.13,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
-      "id": "minimax/minimax-m3.1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.075,
-      "output_per_1m_usd": 0.3,
-      "blended_per_1m_usd": 0.1312,
       "is_free": false,
       "is_open_weight": true
     },
@@ -1342,6 +1322,36 @@
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.5,
       "blended_per_1m_usd": 0.2375,
+      "is_free": false,
+      "is_open_weight": false
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash",
+      "name": "DeepSeek: DeepSeek V4.1 Flash",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.13,
+      "output_per_1m_usd": 0.59,
+      "blended_per_1m_usd": 0.245,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "blended_per_1m_usd": 0.2625,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
+      "id": "tencent/hy4.1-flash:tee",
+      "name": "Tencent: Hy4.1 flash (TEE)",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "blended_per_1m_usd": 0.2625,
       "is_free": false,
       "is_open_weight": false
     },
@@ -2636,16 +2646,6 @@
       "is_open_weight": true
     },
     {
-      "id": "qwen/qwen3.5-397b-a17b",
-      "name": "Qwen: Qwen3.5 397B A17B",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.45,
-      "output_per_1m_usd": 3.0,
-      "blended_per_1m_usd": 1.0875,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
       "id": "google/gemini-3-flash-preview",
       "name": "Google: Gemini 3 Flash Preview",
       "context_length": 1048576,
@@ -2724,6 +2724,16 @@
       "blended_per_1m_usd": 1.25,
       "is_free": false,
       "is_open_weight": false
+    },
+    {
+      "id": "qwen/qwen3.5-397b-a17b",
+      "name": "Qwen: Qwen3.5 397B A17B",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.5,
+      "output_per_1m_usd": 3.6,
+      "blended_per_1m_usd": 1.275,
+      "is_free": false,
+      "is_open_weight": true
     },
     {
       "id": "amazon/ergo-1.0:tee",
