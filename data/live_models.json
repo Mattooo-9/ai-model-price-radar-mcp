@@ -1,6 +1,6 @@
 {
-  "updated_at": 1798377770,
-  "updated_utc": "2026-12-27 13:22 UTC",
+  "updated_at": 1798409956,
+  "updated_utc": "2026-12-27 22:19 UTC",
   "count": 487,
   "free_count": 18,
   "errors": [],
@@ -296,16 +296,6 @@
       "is_open_weight": false
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.02,
-      "output_per_1m_usd": 0.115,
-      "blended_per_1m_usd": 0.0437,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
       "id": "nvidia/nemotron-3.5-lightning",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
       "context_length": 262144,
@@ -324,6 +314,16 @@
       "blended_per_1m_usd": 0.046,
       "is_free": false,
       "is_open_weight": false
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.023,
+      "output_per_1m_usd": 0.135,
+      "blended_per_1m_usd": 0.051,
+      "is_free": false,
+      "is_open_weight": true
     },
     {
       "id": "qwen/qwen4-35b-a3b",
@@ -716,16 +716,6 @@
       "is_open_weight": false
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1017",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.04,
-      "output_per_1m_usd": 0.3,
-      "blended_per_1m_usd": 0.105,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
       "id": "amazon/nova-lite-v1",
       "name": "Amazon: Nova Lite 1.0",
       "context_length": 300000,
@@ -886,6 +876,16 @@
       "is_open_weight": true
     },
     {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.075,
+      "output_per_1m_usd": 0.3,
+      "blended_per_1m_usd": 0.1312,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
       "id": "mistralai/mistral-small-2603:batch",
       "name": "Mistral: Mistral Small 4 (batch)",
       "context_length": 262144,
@@ -952,6 +952,16 @@
       "input_per_1m_usd": 0.0605,
       "output_per_1m_usd": 0.4,
       "blended_per_1m_usd": 0.1454,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.098,
+      "output_per_1m_usd": 0.294,
+      "blended_per_1m_usd": 0.147,
       "is_free": false,
       "is_open_weight": true
     },
@@ -1364,16 +1374,6 @@
       "blended_per_1m_usd": 0.2375,
       "is_free": false,
       "is_open_weight": false
-    },
-    {
-      "id": "minimax/minimax-m3.1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.15,
-      "output_per_1m_usd": 0.6,
-      "blended_per_1m_usd": 0.2625,
-      "is_free": false,
-      "is_open_weight": true
     },
     {
       "id": "upstage/solar-pro4",
@@ -2306,6 +2306,16 @@
       "is_open_weight": false
     },
     {
+      "id": "amazon/ergo-1.0:batch",
+      "name": "Amazon Ergo (batch)",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.5,
+      "output_per_1m_usd": 1.337,
+      "blended_per_1m_usd": 0.7092,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
       "id": "qwen/qwen3.5-122b-a10b",
       "name": "Qwen: Qwen3.5-122B-A10B",
       "context_length": 262144,
@@ -2322,16 +2332,6 @@
       "input_per_1m_usd": 0.72,
       "output_per_1m_usd": 0.72,
       "blended_per_1m_usd": 0.72,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
-      "id": "amazon/ergo-1.0:batch",
-      "name": "Amazon Ergo (batch)",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.485,
-      "output_per_1m_usd": 1.466,
-      "blended_per_1m_usd": 0.7303,
       "is_free": false,
       "is_open_weight": true
     },
