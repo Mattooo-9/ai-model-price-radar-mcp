@@ -1,6 +1,6 @@
 {
-  "updated_at": 1798350594,
-  "updated_utc": "2026-12-27 05:49 UTC",
+  "updated_at": 1798377770,
+  "updated_utc": "2026-12-27 13:22 UTC",
   "count": 487,
   "free_count": 18,
   "errors": [],
@@ -296,6 +296,16 @@
       "is_open_weight": false
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.02,
+      "output_per_1m_usd": 0.115,
+      "blended_per_1m_usd": 0.0437,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
       "id": "nvidia/nemotron-3.5-lightning",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
       "context_length": 262144,
@@ -314,16 +324,6 @@
       "blended_per_1m_usd": 0.046,
       "is_free": false,
       "is_open_weight": false
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.023,
-      "output_per_1m_usd": 0.135,
-      "blended_per_1m_usd": 0.051,
-      "is_free": false,
-      "is_open_weight": true
     },
     {
       "id": "qwen/qwen4-35b-a3b",
@@ -544,6 +544,16 @@
       "blended_per_1m_usd": 0.0772,
       "is_free": false,
       "is_open_weight": false
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.069,
+      "output_per_1m_usd": 0.116,
+      "blended_per_1m_usd": 0.0808,
+      "is_free": false,
+      "is_open_weight": true
     },
     {
       "id": "ibm-granite/granite-4.2-8b",
@@ -1354,16 +1364,6 @@
       "blended_per_1m_usd": 0.2375,
       "is_free": false,
       "is_open_weight": false
-    },
-    {
-      "id": "google/gemma-4-31b-it",
-      "name": "Google: Gemma 4 31B",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.2,
-      "output_per_1m_usd": 0.4,
-      "blended_per_1m_usd": 0.25,
-      "is_free": false,
-      "is_open_weight": true
     },
     {
       "id": "minimax/minimax-m3.1-flash",
