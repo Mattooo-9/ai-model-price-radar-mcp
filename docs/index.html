@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Live OpenRouter Free & Cheapest LLM API Price Radar (480+ Models)</title>
+  <meta name="description" content="Live comparison of 480+ OpenRouter LLM API prices ($/1M input/output tokens), free-tier models ($0/1M), open-weight self-host break-even calculator, and MCP server. Auto-updated every 6 hours." />
+  <link rel="canonical" href="https://mattooo-9.github.io/ai-model-price-radar-mcp/" />
+  <meta property="og:title" content="Live OpenRouter Free & Cheapest LLM API Price Radar" />
+  <meta property="og:description" content="Compare 480+ live LLM token prices, filter free ($0/1M) & open-weight models, and check self-host GPU break-even cost. Updated every 6 hours." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://mattooo-9.github.io/ai-model-price-radar-mcp/" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Live OpenRouter Free & Cheapest LLM API Price Radar",
+    "url": "https://mattooo-9.github.io/ai-model-price-radar-mcp/",
+    "applicationCategory": "DeveloperApplication",
+    "operatingSystem": "Any",
+    "description": "Live OpenRouter LLM API pricing tracker with free-tier filter, open-weight filter, and self-host GPU break-even calculator.",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+  <style>
+    :root {
+      --bg:#090d14; --surface:#111723; --surface2:#182132; --border:#253149;
+      --text:#ecf1f8; --muted:#94a3b8; --accent:#2dd4bf; --accent2:#60a5fa; --good:#4ade80;
+    }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:radial-gradient(circle at 85% 0%,#13273a,var(--bg) 52%); color:var(--text); line-height:1.5; }
+    .wrap { max-width:1160px; margin:0 auto; padding:24px 18px 56px; }
+    header { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:flex-end; gap:14px; margin-bottom:20px; }
+    h1 { margin:0; font-size:clamp(24px,3.8vw,34px); letter-spacing:-0.02em; }
+    .sub { margin:6px 0 0; color:var(--muted); font-size:14px; max-width:700px; }
+    .btn { display:inline-block; padding:9px 14px; border-radius:10px; font-size:13px; font-weight:700; text-decoration:none; border:1px solid var(--border); background:var(--surface2); color:var(--text); }
+    .btn.primary { background:linear-gradient(135deg,var(--accent2),var(--accent)); color:#031217; border:none; }
+    .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px; margin-bottom:16px; }
+    .stat { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:12px 14px; }
+    .stat .v { font-size:22px; font-weight:800; color:var(--accent); }
+    .stat .k { font-size:12px; color:var(--muted); }
+    .card { background:var(--surface); border:1px solid var(--border); border-radius:14px; padding:16px; margin-bottom:16px; }
+    .controls { display:flex; flex-wrap:wrap; gap:10px; align-items:center; }
+    input[type="text"], input[type="number"] { background:var(--bg); color:var(--text); border:1px solid var(--border); border-radius:9px; padding:9px 12px; font-size:14px; }
+    input[type="text"] { flex:1; min-width:220px; }
+    label.chip { display:flex; align-items:center; gap:6px; font-size:13px; background:var(--surface2); border:1px solid var(--border); padding:7px 11px; border-radius:999px; cursor:pointer; }
+    .calc-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; align-items:end; }
+    .calc-grid label { display:block; font-size:12px; color:var(--muted); margin-bottom:4px; }
+    table { width:100%; border-collapse:collapse; font-size:13px; }
+    th, td { padding:9px 8px; border-bottom:1px solid var(--border); text-align:left; }
+    th { color:var(--muted); font-weight:600; }
+    td.num, th.num { text-align:right; font-variant-numeric:tabular-nums; }
+    .badge { font-size:11px; padding:2px 7px; border-radius:999px; font-weight:700; }
+    .badge.free { background:rgba(74,222,128,.16); color:var(--good); }
+    .badge.ow { background:rgba(96,165,250,.16); color:var(--accent2); }
+    code { color:var(--accent); font-size:12.5px; }
+    footer { margin-top:24px; color:var(--muted); font-size:12px; }
+    footer a { color:var(--accent2); }
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Live AI Model Price Radar</h1>
+      <p class="sub">Real-time OpenRouter LLM pricing (<code>$/1M</code> tokens), free-tier models, and self-host GPU break-even math — auto-updated every 6 hours via GitHub Actions with zero logins.</p>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;">
+      <a class="btn" href="https://mattooo-9.github.io/gpu-price-radar-mcp/">GPU Prices</a>
+      <a class="btn" href="https://github.com/Mattooo-9/ai-model-price-radar-mcp">GitHub &amp; MCP</a>
+      <a class="btn primary" href="https://runpod.io?ref=qyhj6rft" rel="sponsored noopener" target="_blank">Self-Host on Runpod</a>
+    </div>
+  </header>
+
+  <div class="stats">
+    <div class="stat"><div class="v" id="sTotal">…</div><div class="k">Live models indexed</div></div>
+    <div class="stat"><div class="v" id="sFree">…</div><div class="k">Free models ($0/1M)</div></div>
+    <div class="stat"><div class="v" id="sOw">…</div><div class="k">Open-weight models</div></div>
+    <div class="stat"><div class="v" id="sUpd" style="font-size:15px;padding-top:6px;">…</div><div class="k">Last refreshed (UTC)</div></div>
+  </div>
+
+  <div class="card">
+    <strong style="display:block;margin-bottom:10px;">API vs. Self-Host GPU Break-Even Calculator</strong>
+    <div class="calc-grid">
+      <div><label for="mTok">Monthly volume (million tokens)</label><input id="mTok" type="number" value="250" min="1" step="10" style="width:100%;" /></div>
+      <div><label for="mApi">Model blended rate ($/1M tokens)</label><input id="mApi" type="number" value="1.20" min="0" step="0.05" style="width:100%;" /></div>
+      <div><label for="mGpu">GPU hourly price ($/hr, e.g. RTX 4090 = $0.34)</label><input id="mGpu" type="number" value="0.34" min="0.05" step="0.02" style="width:100%;" /></div>
+      <div><div id="calcOut" style="font-size:14px;font-weight:700;"></div><a id="calcCta" href="https://runpod.io?ref=qyhj6rft" target="_blank" rel="sponsored noopener" style="font-size:12px;color:var(--accent);">Launch dedicated GPU on Runpod →</a></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="controls">
+      <input id="q" type="text" placeholder="Filter by model (qwen, llama, deepseek, glm, claude, gpt, gemma)..." />
+      <label class="chip"><input type="checkbox" id="fFree" /> Free only ($0)</label>
+      <label class="chip"><input type="checkbox" id="fOw" /> Open-weight only</label>
+      <input id="fCtx" type="number" min="0" step="8000" placeholder="Min ctx" style="width:110px;" />
+    </div>
+  </div>
+
+  <div class="card" style="overflow-x:auto;">
+    <table>
+      <thead>
+        <tr>
+          <th>Model ID</th>
+          <th class="num">Context</th>
+          <th class="num">Input $/1M</th>
+          <th class="num">Output $/1M</th>
+          <th class="num">Blended $/1M</th>
+          <th>Tags</th>
+        </tr>
+      </thead>
+      <tbody id="rows"><tr><td colspan="6" style="color:var(--muted);">Loading live OpenRouter snapshot…</td></tr></tbody>
+    </table>
+  </div>
+
+  <footer>
+    Raw JSON feed: <a href="https://raw.githubusercontent.com/Mattooo-9/ai-model-price-radar-mcp/main/data/live_models.json">data/live_models.json</a> ·
+    MCP Registry: <code>io.github.Mattooo-9/ai-model-price-radar-mcp</code> ·
+    Glama: <a href="https://glama.ai/mcp/servers/Mattooo-9/ai-model-price-radar-mcp">Rated B</a> ·
+    <em>Affiliate disclosure: Runpod deploy links include a referral parameter (<code>ref=qyhj6rft</code>) at zero extra cost to users.</em>
+  </footer>
+</div>
+
+<script>
+let MODELS = [];
+function calc() {
+  const tok = Math.max(0, +document.getElementById("mTok").value || 0);
+  const api = Math.max(0, +document.getElementById("mApi").value || 0);
+  const gpu = Math.max(0, +document.getElementById("mGpu").value || 0);
+  const apiMo = tok * api;
+  const gpuMo = gpu * 730;
+  const diff = apiMo - gpuMo;
+  const out = document.getElementById("calcOut");
+  if (diff > 0) {
+    out.style.color = "#4ade80";
+    out.textContent = `Self-host saves ~$${diff.toFixed(0)}/mo ($${gpuMo.toFixed(0)} vs $${apiMo.toFixed(0)})`;
+  } else {
+    out.style.color = "#60a5fa";
+    out.textContent = `API cheaper by ~$${Math.abs(diff).toFixed(0)}/mo ($${apiMo.toFixed(0)} vs $${gpuMo.toFixed(0)})`;
+  }
+}
+function render() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const freeOnly = document.getElementById("fFree").checked;
+  const owOnly = document.getElementById("fOw").checked;
+  const minCtx = +document.getElementById("fCtx").value || 0;
+  const list = MODELS.filter(m =>
+    (!freeOnly || m.is_free) &&
+    (!owOnly || m.is_open_weight) &&
+    ((+m.context_length || 0) >= minCtx) &&
+    (!q || m.id.toLowerCase().includes(q) || (m.name || "").toLowerCase().includes(q))
+  ).slice(0, 120);
+  const tb = document.getElementById("rows");
+  tb.textContent = "";
+  if (!list.length) {
+    const tr = document.createElement("tr");
+    const td = document.createElement("td");
+    td.colSpan = 6; td.style.color = "#94a3b8"; td.textContent = "No matching models.";
+    tr.appendChild(td); tb.appendChild(tr); return;
+  }
+  for (const m of list) {
+    const tr = document.createElement("tr");
+    const tdId = document.createElement("td");
+    const code = document.createElement("code"); code.textContent = m.id;
+    tdId.appendChild(code);
+    const tdCtx = document.createElement("td"); tdCtx.className = "num"; tdCtx.textContent = m.context_length ? Number(m.context_length).toLocaleString() : "-";
+    const tdIn = document.createElement("td"); tdIn.className = "num"; tdIn.textContent = "$" + Number(m.input_per_1m_usd).toFixed(4);
+    const tdOut = document.createElement("td"); tdOut.className = "num"; tdOut.textContent = "$" + Number(m.output_per_1m_usd).toFixed(4);
+    const tdBl = document.createElement("td"); tdBl.className = "num"; tdBl.textContent = "$" + Number(m.blended_per_1m_usd).toFixed(4);
+    const tdTags = document.createElement("td");
+    if (m.is_free) { const b = document.createElement("span"); b.className = "badge free"; b.textContent = "FREE"; tdTags.appendChild(b); tdTags.appendChild(document.createTextNode(" ")); }
+    if (m.is_open_weight) { const b = document.createElement("span"); b.className = "badge ow"; b.textContent = "OPEN"; tdTags.appendChild(b); }
+    tr.append(tdId, tdCtx, tdIn, tdOut, tdBl, tdTags);
+    tb.appendChild(tr);
+  }
+}
+["mTok","mApi","mGpu"].forEach(id => document.getElementById(id).oninput = calc);
+["q","fFree","fOw","fCtx"].forEach(id => document.getElementById(id).oninput = render);
+["fFree","fOw"].forEach(id => document.getElementById(id).onchange = render);
+calc();
+fetch("https://raw.githubusercontent.com/Mattooo-9/ai-model-price-radar-mcp/main/data/live_models.json")
+  .then(r => r.json())
+  .then(d => {
+    MODELS = d.models || [];
+    document.getElementById("sTotal").textContent = d.count || MODELS.length;
+    document.getElementById("sFree").textContent = d.free_count ?? MODELS.filter(m => m.is_free).length;
+    document.getElementById("sOw").textContent = MODELS.filter(m => m.is_open_weight).length;
+    document.getElementById("sUpd").textContent = d.updated_utc || "-";
+    render();
+  })
+  .catch(() => {
+    document.getElementById("rows").innerHTML = '<tr><td colspan="6" style="color:#f87171;">Failed to fetch live JSON feed.</td></tr>';
+  });
+</script>
+</body>
+</html>
