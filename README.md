@@ -1,6 +1,8 @@
 # AI Model Price Radar MCP (`ai-model-price-radar`)
 
 [![tests](https://github.com/Mattooo-9/ai-model-price-radar-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Mattooo-9/ai-model-price-radar-mcp/actions/workflows/ci.yml)
+[![ai-model-price-radar-mcp MCP server](https://glama.ai/mcp/servers/Mattooo-9/ai-model-price-radar-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Mattooo-9/ai-model-price-radar-mcp)
+[![Official MCP Registry](https://img.shields.io/badge/MCP_Registry-v1.0.1-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=Mattooo-9)
 
 Live LLM API pricing & free-tier tracker (`OpenRouter` public API, zero keys required) exposed automatically:
 1. **Zero-click live break-even calculator:** [mattooo-9.github.io/gpu-price-radar-mcp](https://mattooo-9.github.io/gpu-price-radar-mcp/)
