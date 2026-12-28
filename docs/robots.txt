@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mattooo-9.github.io/ai-model-price-radar-mcp/sitemap.xml
