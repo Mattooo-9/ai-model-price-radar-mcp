@@ -1,0 +1,16 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      runpodRefCode:
+        type: string
+        description: Optional RunPod referral code appended to self-host deploy links.
+  commandFunction: |-
+    (config) => ({
+      command: 'python',
+      args: ['mcp_server.py'],
+      env: {
+        ...(config.runpodRefCode ? { RUNPOD_REF_CODE: config.runpodRefCode } : {}),
+      }
+    })
