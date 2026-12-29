@@ -1,6 +1,6 @@
 {
-  "updated_at": 1798497043,
-  "updated_utc": "2026-12-28 22:30 UTC",
+  "updated_at": 1798528351,
+  "updated_utc": "2026-12-29 07:12 UTC",
   "count": 482,
   "free_count": 18,
   "errors": [],
@@ -196,6 +196,26 @@
       "is_open_weight": true
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.015,
+      "output_per_1m_usd": 0.06,
+      "blended_per_1m_usd": 0.0262,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest",
+      "name": "DeepSeek: DeepSeek Flash Latest",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.015,
+      "output_per_1m_usd": 0.06,
+      "blended_per_1m_usd": 0.0262,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
       "id": "mistralai/mistral-nemo",
       "name": "Mistral: Mistral Nemo",
       "context_length": 131072,
@@ -256,26 +276,6 @@
       "is_open_weight": true
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.02,
-      "output_per_1m_usd": 0.1,
-      "blended_per_1m_usd": 0.04,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
-      "id": "~deepseek/deepseek-flash-latest",
-      "name": "DeepSeek: DeepSeek Flash Latest",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.02,
-      "output_per_1m_usd": 0.1,
-      "blended_per_1m_usd": 0.04,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
       "id": "sao10k/l3-lunaris-8b",
       "name": "Sao10K: Llama 3 8B Lunaris",
       "context_length": 8192,
@@ -304,16 +304,6 @@
       "blended_per_1m_usd": 0.046,
       "is_free": false,
       "is_open_weight": false
-    },
-    {
-      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.023,
-      "output_per_1m_usd": 0.135,
-      "blended_per_1m_usd": 0.051,
-      "is_free": false,
-      "is_open_weight": true
     },
     {
       "id": "qwen/qwen4-35b-a3b",
@@ -436,6 +426,16 @@
       "is_open_weight": true
     },
     {
+      "id": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.038,
+      "output_per_1m_usd": 0.135,
+      "blended_per_1m_usd": 0.0622,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
       "id": "google/gemma-3-4b-it",
       "name": "Google: Gemma 3 4B",
       "context_length": 131072,
@@ -492,6 +492,16 @@
       "input_per_1m_usd": 0.048,
       "output_per_1m_usd": 0.144,
       "blended_per_1m_usd": 0.072,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
+      "id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.063,
+      "output_per_1m_usd": 0.106,
+      "blended_per_1m_usd": 0.0737,
       "is_free": false,
       "is_open_weight": true
     },
@@ -626,16 +636,6 @@
       "is_open_weight": false
     },
     {
-      "id": "google/gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B ",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.0638,
-      "output_per_1m_usd": 0.1913,
-      "blended_per_1m_usd": 0.0957,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
       "id": "deepseek/deepseek-v4.1-flash",
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "context_length": 1048576,
@@ -766,6 +766,16 @@
       "is_open_weight": true
     },
     {
+      "id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B ",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.075,
+      "output_per_1m_usd": 0.225,
+      "blended_per_1m_usd": 0.1125,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
       "id": "qwen/qwen3.5-flash-02-23",
       "name": "Qwen: Qwen3.5-Flash",
       "context_length": 1000000,
@@ -872,16 +882,6 @@
       "input_per_1m_usd": 0.08,
       "output_per_1m_usd": 0.28,
       "blended_per_1m_usd": 0.13,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
-      "id": "minimax/minimax-m3.1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.075,
-      "output_per_1m_usd": 0.3,
-      "blended_per_1m_usd": 0.1312,
       "is_free": false,
       "is_open_weight": true
     },
@@ -1246,6 +1246,16 @@
       "is_open_weight": true
     },
     {
+      "id": "qwen/qwen3-235b-a22b-2507",
+      "name": "Qwen: Qwen3 235B A22B Instruct 2507",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.09,
+      "output_per_1m_usd": 0.55,
+      "blended_per_1m_usd": 0.205,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
       "id": "liquid/lfm-2.5-24b-a2b",
       "name": "LiquidAI: LFM2.5-24B-A2B",
       "context_length": 128000,
@@ -1366,12 +1376,12 @@
       "is_open_weight": false
     },
     {
-      "id": "google/gemma-4-31b-it",
-      "name": "Google: Gemma 4 31B",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.2,
-      "output_per_1m_usd": 0.4,
-      "blended_per_1m_usd": 0.25,
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.15,
+      "output_per_1m_usd": 0.6,
+      "blended_per_1m_usd": 0.2625,
       "is_free": false,
       "is_open_weight": true
     },
@@ -1504,16 +1514,6 @@
       "blended_per_1m_usd": 0.3,
       "is_free": false,
       "is_open_weight": false
-    },
-    {
-      "id": "qwen/qwen3-235b-a22b-2507",
-      "name": "Qwen: Qwen3 235B A22B Instruct 2507",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.14,
-      "output_per_1m_usd": 0.8,
-      "blended_per_1m_usd": 0.305,
-      "is_free": false,
-      "is_open_weight": true
     },
     {
       "id": "deepseek/deepseek-v3.2-exp",
@@ -2639,9 +2639,9 @@
       "id": "deepseek/deepseek-v4-pro",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "context_length": 1048576,
-      "input_per_1m_usd": 0.8587,
-      "output_per_1m_usd": 1.5217,
-      "blended_per_1m_usd": 1.0245,
+      "input_per_1m_usd": 0.89,
+      "output_per_1m_usd": 1.5069,
+      "blended_per_1m_usd": 1.0442,
       "is_free": false,
       "is_open_weight": true
     },
