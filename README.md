@@ -12,7 +12,7 @@ Live LLM API pricing & free-tier tracker (`OpenRouter` public API, zero keys req
 ## Live AI Model Prices
 
 <!-- LIVE_MODELS_START -->
-_Last auto-updated: **2026-12-29 19:59 UTC** (482 live models, **18 free** via OpenRouter API). Raw JSON feed: [`data/live_models.json`](https://raw.githubusercontent.com/Mattooo-9/ai-model-price-radar-mcp/main/data/live_models.json)_
+_Last auto-updated: **2026-12-30 06:34 UTC** (482 live models, **18 free** via OpenRouter API). Raw JSON feed: [`data/live_models.json`](https://raw.githubusercontent.com/Mattooo-9/ai-model-price-radar-mcp/main/data/live_models.json)_
 
 ### Free Models (`$0 / 1M` tokens, top by context)
 
@@ -34,8 +34,6 @@ _Last auto-updated: **2026-12-29 19:59 UTC** (482 live models, **18 free** via O
 | Model ID | Context | Input $/1M | Output $/1M | Open-Weight |
 |---|---:|---:|---:|:---:|
 | `meta-llama/llama-3.1-8b-instruct` | 131,072 | $0.0200 | $0.0400 | Yes |
-| `deepseek/deepseek-v4.1-flash-1214` | 1,048,576 | $0.0150 | $0.0600 | Yes |
-| `~deepseek/deepseek-flash-latest` | 1,048,576 | $0.0150 | $0.0600 | Yes |
 | `mistralai/mistral-nemo` | 131,072 | $0.0290 | $0.0300 | Yes |
 | `scaledown/extract` | 1,000,000 | $0.0400 | $0.0000 | No |
 | `scaledown/summarize` | 1,000,000 | $0.0400 | $0.0000 | No |
@@ -45,6 +43,8 @@ _Last auto-updated: **2026-12-29 19:59 UTC** (482 live models, **18 free** via O
 | `thinkingmachines/inkling-2-mini` | 1,048,576 | $0.0248 | $0.0990 | No |
 | `openai/gpt-oss-20b:batch` | 131,072 | $0.0240 | $0.1120 | No |
 | `upstage/solar-mini-4-5` | 524,288 | $0.0300 | $0.1200 | No |
+| `google/gemma-4-26b-a4b-it:tee` | 262,144 | $0.0320 | $0.1170 | Yes |
+| `qwen/qwen3.7-flash` | 1,000,000 | $0.0300 | $0.1300 | Yes |
 
 > **High token volume?** Self-host open-weight models (`Qwen`, `Llama`, `DeepSeek`, `Mistral`) on a dedicated GPU starting near `$0.16–$0.34/hr`: [Deploy on Runpod](https://runpod.io?ref=qyhj6rft) *(referral link)* · [Compare live GPU prices](https://github.com/Mattooo-9/gpu-price-radar-mcp).
 <!-- LIVE_MODELS_END -->
