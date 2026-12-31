@@ -12,7 +12,7 @@ Live LLM API pricing & free-tier tracker (`OpenRouter` public API, zero keys req
 ## Live AI Model Prices
 
 <!-- LIVE_MODELS_START -->
-_Last auto-updated: **2026-12-30 19:36 UTC** (482 live models, **18 free** via OpenRouter API). Raw JSON feed: [`data/live_models.json`](https://raw.githubusercontent.com/Mattooo-9/ai-model-price-radar-mcp/main/data/live_models.json)_
+_Last auto-updated: **2026-12-31 06:26 UTC** (482 live models, **18 free** via OpenRouter API). Raw JSON feed: [`data/live_models.json`](https://raw.githubusercontent.com/Mattooo-9/ai-model-price-radar-mcp/main/data/live_models.json)_
 
 ### Free Models (`$0 / 1M` tokens, top by context)
 
@@ -40,11 +40,11 @@ _Last auto-updated: **2026-12-30 19:36 UTC** (482 live models, **18 free** via O
 | `mistralai/mistral-nemo:tee` | 131,072 | $0.0300 | $0.0300 | Yes |
 | `scaledown/toolcall-fast` | 100,000 | $0.0400 | $0.0000 | No |
 | `z-ai/glm-5.3-flash:batch` | 1,048,576 | $0.0230 | $0.0680 | Yes |
+| `google/gemma-3-4b-it` | 131,072 | $0.0400 | $0.0500 | Yes |
 | `thinkingmachines/inkling-2-mini` | 1,048,576 | $0.0248 | $0.0990 | No |
 | `openai/gpt-oss-20b:batch` | 131,072 | $0.0240 | $0.1120 | No |
 | `upstage/solar-mini-4-5` | 524,288 | $0.0300 | $0.1200 | No |
 | `google/gemma-4-26b-a4b-it:tee` | 262,144 | $0.0320 | $0.1170 | Yes |
-| `qwen/qwen3.7-flash` | 1,000,000 | $0.0300 | $0.1300 | Yes |
 
 > **High token volume?** Self-host open-weight models (`Qwen`, `Llama`, `DeepSeek`, `Mistral`) on a dedicated GPU starting near `$0.16–$0.34/hr`: [Deploy on Runpod](https://runpod.io?ref=qyhj6rft) *(referral link)* · [Compare live GPU prices](https://github.com/Mattooo-9/gpu-price-radar-mcp).
 <!-- LIVE_MODELS_END -->
