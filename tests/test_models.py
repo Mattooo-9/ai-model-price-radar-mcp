@@ -36,6 +36,18 @@ class TestAIModelRadar(unittest.TestCase):
                     "pricing": {"prompt": "0.0000003", "completion": "0.000001"},
                 },
                 {
+                    "id": "openai/gpt-oss-20b",
+                    "name": "OpenAI GPT-OSS 20B",
+                    "context_length": 131072,
+                    "pricing": {"prompt": "0.00000005", "completion": "0.0000002"},
+                },
+                {
+                    "id": "ibm-granite/granite-4.2-8b",
+                    "name": "IBM Granite 4.2 8B",
+                    "context_length": 131072,
+                    "pricing": {"prompt": "0.0000001", "completion": "0.0000002"},
+                },
+                {
                     "id": "qwen/qwen4-35b-a3b:batch",
                     "name": "Qwen4 35B A3B (batch)",
                     "context_length": 262144,
@@ -56,15 +68,17 @@ class TestAIModelRadar(unittest.TestCase):
             ]
         }
         rows = parse_openrouter_models(fixture)
-        self.assertEqual(len(rows), 6)
+        self.assertEqual(len(rows), 8)
         self.assertTrue(rows[0]["is_free"])
         by_id = {r["id"]: r for r in rows}
         self.assertEqual(by_id["deepseek/deepseek-chat"]["input_per_1m_usd"], 0.2)
         self.assertEqual(by_id["deepseek/deepseek-chat"]["output_per_1m_usd"], 0.6)
         self.assertTrue(by_id["meta/muse-glimmer-1.5"]["is_open_weight"])
+        self.assertTrue(by_id["openai/gpt-oss-20b"]["is_open_weight"])
+        self.assertTrue(by_id["ibm-granite/granite-4.2-8b"]["is_open_weight"])
         self.assertFalse(by_id["vendor/closed-max"]["is_open_weight"])
         self.assertEqual(len(filter_models(rows, free_only=True)), 1)
-        self.assertEqual(len(filter_models(rows, open_weight_only=True)), 5)
+        self.assertEqual(len(filter_models(rows, open_weight_only=True)), 7)
 
     def test_mcp_rpc_endpoints(self) -> None:
         init = handle_rpc({"jsonrpc": "2.0", "id": 1, "method": "initialize", "params": {}})

@@ -63,6 +63,7 @@ def parse_openrouter_models(payload: dict[str, Any]) -> list[dict[str, Any]]:
                         "llama", "qwen", "deepseek", "mistral", "gemma", "phi", "glm",
                         "yi-", "command-r", "muse-glimmer", "muse-spark-open", "ergo",
                         "minimax", "kimi", "nemotron", "olmo",
+                        "gpt-oss", "granite", "minicpm", "devstral", "codestral",
                     )
                 ),
             }
