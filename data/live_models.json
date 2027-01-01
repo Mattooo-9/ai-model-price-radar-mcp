@@ -1,7 +1,7 @@
 {
-  "updated_at": 1798786714,
-  "updated_utc": "2027-01-01 06:58 UTC",
-  "count": 480,
+  "updated_at": 1798833291,
+  "updated_utc": "2027-01-01 19:54 UTC",
+  "count": 481,
   "free_count": 18,
   "errors": [],
   "models": [
@@ -186,6 +186,16 @@
       "is_open_weight": false
     },
     {
+      "id": "meta-llama/llama-3.1-8b-instruct",
+      "name": "Meta: Llama 3.1 8B Instruct",
+      "context_length": 131072,
+      "input_per_1m_usd": 0.02,
+      "output_per_1m_usd": 0.04,
+      "blended_per_1m_usd": 0.025,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
       "id": "mistralai/mistral-nemo",
       "name": "Mistral: Mistral Nemo",
       "context_length": 131072,
@@ -286,6 +296,16 @@
       "is_open_weight": true
     },
     {
+      "id": "google/gemma-4-31b-it",
+      "name": "Google: Gemma 4 31B",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.041,
+      "output_per_1m_usd": 0.069,
+      "blended_per_1m_usd": 0.048,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
       "id": "qwen/qwen4-35b-a3b",
       "name": "Qwen: Qwen4 35B A3B",
       "context_length": 1048576,
@@ -316,16 +336,6 @@
       "is_open_weight": true
     },
     {
-      "id": "google/gemma-4-26b-a4b-it",
-      "name": "Google: Gemma 4 26B A4B ",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.0329,
-      "output_per_1m_usd": 0.1206,
-      "blended_per_1m_usd": 0.0548,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
       "id": "qwen/qwen3.7-flash",
       "name": "Qwen: Qwen3.7 Flash",
       "context_length": 1000000,
@@ -352,16 +362,6 @@
       "input_per_1m_usd": 0.0296,
       "output_per_1m_usd": 0.136,
       "blended_per_1m_usd": 0.0562,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
-      "id": "meta-llama/llama-3.1-8b-instruct",
-      "name": "Meta: Llama 3.1 8B Instruct",
-      "context_length": 131072,
-      "input_per_1m_usd": 0.05,
-      "output_per_1m_usd": 0.08,
-      "blended_per_1m_usd": 0.0575,
       "is_free": false,
       "is_open_weight": true
     },
@@ -404,16 +404,6 @@
       "blended_per_1m_usd": 0.0614,
       "is_free": false,
       "is_open_weight": false
-    },
-    {
-      "id": "mistralai/mistral-5-nano",
-      "name": "Mistral: Mistral 5 Nano",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.042,
-      "output_per_1m_usd": 0.12,
-      "blended_per_1m_usd": 0.0615,
-      "is_free": false,
-      "is_open_weight": true
     },
     {
       "id": "deepseek/deepseek-v4.1-flash-1017:batch",
@@ -556,6 +546,16 @@
       "is_open_weight": false
     },
     {
+      "id": "google/gemma-4-26b-a4b-it",
+      "name": "Google: Gemma 4 26B A4B ",
+      "context_length": 262144,
+      "input_per_1m_usd": 0.0455,
+      "output_per_1m_usd": 0.221,
+      "blended_per_1m_usd": 0.0894,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
       "id": "deepseek/deepseek-v4-flash-0731",
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
       "context_length": 1048576,
@@ -572,16 +572,6 @@
       "input_per_1m_usd": 0.06,
       "output_per_1m_usd": 0.18,
       "blended_per_1m_usd": 0.09,
-      "is_free": false,
-      "is_open_weight": true
-    },
-    {
-      "id": "google/gemma-4-31b-it",
-      "name": "Google: Gemma 4 31B",
-      "context_length": 262144,
-      "input_per_1m_usd": 0.079,
-      "output_per_1m_usd": 0.132,
-      "blended_per_1m_usd": 0.0922,
       "is_free": false,
       "is_open_weight": true
     },
@@ -796,8 +786,8 @@
       "is_open_weight": true
     },
     {
-      "id": "mistralai/mistral-5-flash",
-      "name": "Mistral: Mistral 5 Flash",
+      "id": "mistralai/mistral-5-nano",
+      "name": "Mistral: Mistral 5 Nano",
       "context_length": 1048576,
       "input_per_1m_usd": 0.084,
       "output_per_1m_usd": 0.24,
@@ -852,6 +842,16 @@
       "input_per_1m_usd": 0.08,
       "output_per_1m_usd": 0.28,
       "blended_per_1m_usd": 0.13,
+      "is_free": false,
+      "is_open_weight": true
+    },
+    {
+      "id": "minimax/minimax-m3.1-flash",
+      "name": "MiniMax: MiniMax M3.1 Flash",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.075,
+      "output_per_1m_usd": 0.3,
+      "blended_per_1m_usd": 0.1312,
       "is_free": false,
       "is_open_weight": true
     },
@@ -1316,18 +1316,18 @@
       "is_open_weight": true
     },
     {
-      "id": "deepseek/deepseek-v4.1-flash-1214",
-      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
+      "id": "mistralai/mistral-5-flash",
+      "name": "Mistral: Mistral 5 Flash",
       "context_length": 1048576,
-      "input_per_1m_usd": 0.15,
-      "output_per_1m_usd": 0.6,
-      "blended_per_1m_usd": 0.2625,
+      "input_per_1m_usd": 0.168,
+      "output_per_1m_usd": 0.48,
+      "blended_per_1m_usd": 0.246,
       "is_free": false,
       "is_open_weight": true
     },
     {
-      "id": "minimax/minimax-m3.1-flash",
-      "name": "MiniMax: MiniMax M3.1 Flash",
+      "id": "deepseek/deepseek-v4.1-flash-1214",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "context_length": 1048576,
       "input_per_1m_usd": 0.15,
       "output_per_1m_usd": 0.6,
@@ -2346,36 +2346,6 @@
       "is_open_weight": true
     },
     {
-      "id": "google/gemini-3.6-flash:batch",
-      "name": "Google: Gemini 3.6 Flash (batch)",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.375,
-      "output_per_1m_usd": 1.875,
-      "blended_per_1m_usd": 0.75,
-      "is_free": false,
-      "is_open_weight": false
-    },
-    {
-      "id": "google/gemini-3.7-flash:batch",
-      "name": "Google: Gemini 3.7 Flash (batch)",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.375,
-      "output_per_1m_usd": 1.875,
-      "blended_per_1m_usd": 0.75,
-      "is_free": false,
-      "is_open_weight": false
-    },
-    {
-      "id": "google/gemini-3.8-flash:batch",
-      "name": "Google: Gemini 3.8 Flash (batch)",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.375,
-      "output_per_1m_usd": 1.875,
-      "blended_per_1m_usd": 0.75,
-      "is_free": false,
-      "is_open_weight": false
-    },
-    {
       "id": "mistralai/mistral-large-2512",
       "name": "Mistral: Mistral Large 3 2512",
       "context_length": 262144,
@@ -2806,8 +2776,8 @@
       "is_open_weight": true
     },
     {
-      "id": "google/gemini-3.6-flash",
-      "name": "Google: Gemini 3.6 Flash",
+      "id": "google/gemini-3.6-flash:batch",
+      "name": "Google: Gemini 3.6 Flash (batch)",
       "context_length": 1048576,
       "input_per_1m_usd": 0.75,
       "output_per_1m_usd": 3.75,
@@ -2816,8 +2786,18 @@
       "is_open_weight": false
     },
     {
-      "id": "google/gemini-3.7-flash",
-      "name": "Google: Gemini 3.7 Flash",
+      "id": "google/gemini-3.7-flash:batch",
+      "name": "Google: Gemini 3.7 Flash (batch)",
+      "context_length": 1048576,
+      "input_per_1m_usd": 0.75,
+      "output_per_1m_usd": 3.75,
+      "blended_per_1m_usd": 1.5,
+      "is_free": false,
+      "is_open_weight": false
+    },
+    {
+      "id": "google/gemini-3.8-flash:batch",
+      "name": "Google: Gemini 3.8 Flash (batch)",
       "context_length": 1048576,
       "input_per_1m_usd": 0.75,
       "output_per_1m_usd": 3.75,
@@ -2924,16 +2904,6 @@
       "blended_per_1m_usd": 1.625,
       "is_free": false,
       "is_open_weight": true
-    },
-    {
-      "id": "google/gemini-3.8-flash",
-      "name": "Google: Gemini 3.8 Flash",
-      "context_length": 1048576,
-      "input_per_1m_usd": 0.825,
-      "output_per_1m_usd": 4.125,
-      "blended_per_1m_usd": 1.65,
-      "is_free": false,
-      "is_open_weight": false
     },
     {
       "id": "moonshotai/kimi-k3.1-pro:batch",
@@ -3184,6 +3154,16 @@
       "blended_per_1m_usd": 2.0,
       "is_free": false,
       "is_open_weight": true
+    },
+    {
+      "id": "river/river-1-base",
+      "name": "River: River-1 Base",
+      "context_length": 1048576,
+      "input_per_1m_usd": 1.0,
+      "output_per_1m_usd": 5.0,
+      "blended_per_1m_usd": 2.0,
+      "is_free": false,
+      "is_open_weight": false
     },
     {
       "id": "anthropic/claude-sonnet-5.5:batch",
@@ -3446,6 +3426,26 @@
       "is_open_weight": false
     },
     {
+      "id": "google/gemini-3.6-flash",
+      "name": "Google: Gemini 3.6 Flash",
+      "context_length": 1048576,
+      "input_per_1m_usd": 1.5,
+      "output_per_1m_usd": 7.5,
+      "blended_per_1m_usd": 3.0,
+      "is_free": false,
+      "is_open_weight": false
+    },
+    {
+      "id": "google/gemini-3.7-flash",
+      "name": "Google: Gemini 3.7 Flash",
+      "context_length": 1048576,
+      "input_per_1m_usd": 1.5,
+      "output_per_1m_usd": 7.5,
+      "blended_per_1m_usd": 3.0,
+      "is_free": false,
+      "is_open_weight": false
+    },
+    {
       "id": "google/gemini-4-hydrogen",
       "name": "Google: Gemini 4 Hydrogen",
       "context_length": 1048576,
@@ -3634,6 +3634,16 @@
       "blended_per_1m_usd": 3.0125,
       "is_free": false,
       "is_open_weight": true
+    },
+    {
+      "id": "google/gemini-3.8-flash",
+      "name": "Google: Gemini 3.8 Flash",
+      "context_length": 1048576,
+      "input_per_1m_usd": 1.65,
+      "output_per_1m_usd": 8.25,
+      "blended_per_1m_usd": 3.3,
+      "is_free": false,
+      "is_open_weight": false
     },
     {
       "id": "google/gemini-3.5-flash",
